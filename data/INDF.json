@@ -2984,7 +2984,16 @@
     "open": 7375.0,
     "high": 7400.0,
     "low": 7225.0,
-    "close": null,
+    "close": 7275.0,
     "volume": 4014300
+  },
+  {
+    "ticker": "INDF",
+    "date": "2026-12-22",
+    "open": 7275.0,
+    "high": 7350.0,
+    "low": 7250.0,
+    "close": null,
+    "volume": 2667200
   }
 ]

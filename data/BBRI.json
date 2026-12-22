@@ -2984,7 +2984,16 @@
     "open": 3030.0,
     "high": 3030.0,
     "low": 2980.0,
-    "close": null,
+    "close": 3000.0,
     "volume": 251984900
+  },
+  {
+    "ticker": "BBRI",
+    "date": "2026-12-22",
+    "open": 2990.0,
+    "high": 3000.0,
+    "low": 2950.0,
+    "close": null,
+    "volume": 149559500
   }
 ]
