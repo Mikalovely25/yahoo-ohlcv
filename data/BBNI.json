@@ -2993,7 +2993,16 @@
     "open": 3300.0,
     "high": 3310.0,
     "low": 3250.0,
-    "close": null,
+    "close": 3300.0,
     "volume": 43796900
+  },
+  {
+    "ticker": "BBNI",
+    "date": "2026-12-23",
+    "open": 3300.0,
+    "high": 3340.0,
+    "low": 3280.0,
+    "close": null,
+    "volume": 26563500
   }
 ]
