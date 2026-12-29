@@ -3011,7 +3011,16 @@
     "open": 2180.0,
     "high": 2200.0,
     "low": 2130.0,
-    "close": null,
+    "close": 2140.0,
     "volume": 57021400
+  },
+  {
+    "ticker": "TLKM",
+    "date": "2026-12-29",
+    "open": 2170.0,
+    "high": 2220.0,
+    "low": 2120.0,
+    "close": null,
+    "volume": 74809900
   }
 ]
