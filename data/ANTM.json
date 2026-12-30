@@ -3020,7 +3020,16 @@
     "open": 2520.0,
     "high": 2540.0,
     "low": 2420.0,
-    "close": null,
+    "close": 2470.0,
     "volume": 53082500
+  },
+  {
+    "ticker": "ANTM",
+    "date": "2026-12-30",
+    "open": 2460.0,
+    "high": 2520.0,
+    "low": 2420.0,
+    "close": null,
+    "volume": 29225400
   }
 ]

@@ -3011,7 +3011,16 @@
     "open": 25.0,
     "high": 25.0,
     "low": 24.0,
-    "close": null,
+    "close": 25.0,
     "volume": 2695509800
+  },
+  {
+    "ticker": "GOTO",
+    "date": "2026-12-30",
+    "open": 25.0,
+    "high": 25.0,
+    "low": 24.0,
+    "close": null,
+    "volume": 2411485000
   }
 ]

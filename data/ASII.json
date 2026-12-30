@@ -3020,7 +3020,16 @@
     "open": 5625.0,
     "high": 5650.0,
     "low": 5400.0,
-    "close": null,
+    "close": 5500.0,
     "volume": 28206900
+  },
+  {
+    "ticker": "ASII",
+    "date": "2026-12-30",
+    "open": 5500.0,
+    "high": 5575.0,
+    "low": 5500.0,
+    "close": null,
+    "volume": 38337000
   }
 ]

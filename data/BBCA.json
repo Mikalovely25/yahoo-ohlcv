@@ -3011,7 +3011,16 @@
     "open": 5975.0,
     "high": 6025.0,
     "low": 5950.0,
-    "close": null,
+    "close": 5975.0,
     "volume": 73363000
+  },
+  {
+    "ticker": "BBCA",
+    "date": "2026-12-30",
+    "open": 5975.0,
+    "high": 6050.0,
+    "low": 5975.0,
+    "close": null,
+    "volume": 128786900
   }
 ]
